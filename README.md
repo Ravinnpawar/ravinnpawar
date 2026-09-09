@@ -1,132 +1,105 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Ravindra%20Pawar&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20Solution%20Architect%20%7C%20Mobile%20Architect%20%7C%20Ex-Google%20%7C%20Ex-JPMC&descSize=16&descAlignY=58&descColor=a8d8ea" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Ravindra%20Pawar&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Backend%20Engineer%20%C2%B7%20Java%20%7C%20Spring%20Boot%20%7C%20Microservices%20%7C%20AWS&descSize=16&descAlignY=58&descColor=a8d8ea" />
 
-### 🧠 12+ Years Shipping Production Systems · Now Architecting AI Into Them
+### 🧠 12+ Years Building Production Systems Where Correctness Is the Requirement
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ravindra-pawar-51522283/)
-[![Twitter](https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/ravinnpawar)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ravinnpawar@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ravinnpawar)
 
-> **Available for remote AI architecture contracts worldwide** · IST, overlaps EU & US-East
+> **Open to Java / Spring Boot backend roles — Pune**
 
 ---
 
 ## 👨‍💻 About
 
-```kotlin
-data class RavindraPawar(
-    val title       : String = "AI Solution Architect · Mobile Architect",
-    val experience  : String = "12+ years — Google Play Protect, JP Morgan Chase, Cognizant",
-    val designs     : List<String> = listOf(
-        "LLM & RAG systems", "Agentic workflows", "On-device / Edge AI",
-        "AI-augmented mobile platforms", "Cloud AI infrastructure"
-    ),
-    val proofOfScale: String = "Security systems touching billions of Android devices",
-    val availableFor: String = "Remote contracts — architecture, delivery, advisory",
-    val location    : String = "Pune, India 🇮🇳 · Remote Worldwide 🌐"
-)
-```
+Twelve years across Google Play Protect, JP Morgan Chase and Walmart platforms — places where a design mistake isn't a bug ticket, it's a security incident or a payment that went out twice.
 
-I spent a decade making systems survive contact with **billions of users** — at Google Play Protect and JP Morgan Chase, where an architectural mistake is a security incident, not a bug ticket.
+That shapes how I build services. Transaction boundaries reasoned about rather than annotated out of habit. Idempotency assumed, not bolted on after the first duplicate charge. The degraded path designed before the happy path is finished. Most production incidents I've watched were not clever failures — they were the ordinary case nobody drew on the whiteboard.
 
-That is the skill AI projects are short on. Most AI pilots don't fail because the model is wrong; they fail on **latency, cost, evaluation, data boundaries, and the last mile into a real product**. My job is to design the system around the model so it actually ships.
-
----
-
-## 🎯 What I Do
-
-| Area | What I Deliver |
-|---|---|
-| 🧩 **AI Solution Architecture** | End-to-end design: model selection, RAG vs. fine-tune vs. prompt, cost/latency budgets, fallback paths |
-| 🔍 **RAG & Knowledge Systems** | Chunking and retrieval strategy, vector store selection, grounding, hallucination controls, eval harnesses |
-| 🤖 **Agentic Systems** | Tool-calling design, orchestration, guardrails, human-in-the-loop checkpoints, failure containment |
-| 📱 **Edge & On-Device AI** | On-device inference, hybrid edge/cloud splits, privacy-preserving architectures, battery & memory budgets |
-| 🏛️ **Enterprise Readiness** | Data governance, PII boundaries, auditability, regulated-industry constraints (banking-grade) |
-| 🚀 **Delivery** | Reference implementations, ADRs, team enablement — not slideware |
-
----
-
-## 🏢 Experience
-
-| Company | Role | Scope |
-|---|---|---|
-| 🔵 **Google** | Android Engineer — Play Protect | Security infrastructure protecting **billions of Android devices**; ML-driven threat detection at platform scale |
-| 🏦 **JP Morgan Chase** | Senior Android Developer | Enterprise mobile banking under strict regulatory, security and audit constraints |
-| 🟠 **Cognizant** | Senior Android Developer / Architect | Architecture ownership, technical governance, engineer mentoring across delivery teams |
-
-> **Recruiter note:** the through-line is *high-stakes, high-scale, heavily-governed systems*. That's the same problem shape as enterprise AI deployment.
+My recent work is backend ownership: designing and deploying **Spring Boot microservices** into production.
 
 ---
 
 ## 🛠️ Stack
 
-**AI / ML**
+**Core**
 
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Anthropic](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG%20Pipelines-4B32C3?style=for-the-badge)
-![Vector DB](https://img.shields.io/badge/Vector%20DBs-FF6B00?style=for-the-badge)
-![TensorFlow Lite](https://img.shields.io/badge/TF%20Lite-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge)
+![Java](https://img.shields.io/badge/Java%2021-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot%203-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
+![Hibernate](https://img.shields.io/badge/JPA%20%2F%20Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![REST](https://img.shields.io/badge/REST%20%2F%20OpenAPI-005571?style=for-the-badge)
 
-**Languages**
+**Data & Messaging**
 
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=for-the-badge&logo=flyway&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
-**Cloud & Platform**
+**Platform & Delivery**
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-**Mobile & Architecture**
+**Testing**
 
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-00C853?style=for-the-badge)
-![MVVM](https://img.shields.io/badge/MVVM-FF6F00?style=for-the-badge)
-![MVI](https://img.shields.io/badge/MVI-6200EA?style=for-the-badge)
+![JUnit5](https://img.shields.io/badge/JUnit%205-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![Testcontainers](https://img.shields.io/badge/Testcontainers-291A47?style=for-the-badge)
+![Mockito](https://img.shields.io/badge/Mockito-78A641?style=for-the-badge)
+
+**Also:** Kotlin and Android — Jetpack Compose, Clean Architecture, MVVM. Twelve years of it, and the reason I take layering, state and lifecycle seriously on the backend too.
 
 ---
 
-## 📐 How I Approach an AI Problem
+## 🏢 Experience
+
+Employed by **Cognizant** and **Capgemini**; the household names below are the clients I delivered for.
+
+| Employer | Client / Programme | Role |
+|---|---|---|
+| 🟠 **Cognizant** | **Walmart** — global retail platform | Senior Software Developer · backend services |
+| 🟠 **Cognizant** | **JP Morgan Chase** | Senior Developer · enterprise banking under regulatory and audit constraints |
+| 🟠 **Cognizant** | **Google — Play Protect** | Infra Technology Specialist / Team Lead · security infrastructure at Android-platform scale |
+| 🔷 **SwiftWIN** | Foot Locker, Torrid | Android Team Lead |
+| 🔷 **Capgemini** | — | Senior Consultant |
+
+> **Recruiter note:** the through-line is *high-scale, heavily-governed systems* — banking, platform security, global retail. Same problem shape as most enterprise backend work.
+
+---
+
+## 📐 How I Build a Service
 
 ```
-1. Define the failure mode first    → What does "wrong" cost? That sets the whole architecture.
-2. Cheapest thing that could work   → Prompt < RAG < fine-tune < custom. Escalate only on evidence.
-3. Budget before build              → Latency, token cost, and eval targets agreed up front.
-4. Evaluate or it isn't shipped     → Golden sets, regression suites, measurable quality gates.
-5. Design the degraded path         → What happens when the model is slow, down, or confidently wrong.
-6. Hand it over cleanly             → ADRs, runbooks, and a team that can maintain it without me.
+1. Define the failure mode first   → What does "wrong" cost? That sets the whole design.
+2. Correctness at the boundary     → Validate at the edge; never let bad input reach the database.
+3. One error contract              → Every failure the same shape. RFC 7807, not ad-hoc JSON.
+4. Migrations own the schema       → Flyway writes it, Hibernate only validates it.
+5. Design for the retry            → Idempotency keys and unique constraints, not hope.
+6. Test against the real thing     → Testcontainers over mocks wherever the database has an opinion.
 ```
 
 ---
 
 ## 📌 Featured Work
 
-### 🤖 
-**•	AI Knowledge Assistant.** (https://github.com/Ravinnpawar)
-> *One-line problem statement — what it does and for whom*
+### ☕ [spring-boot-order-service](https://github.com/Ravinnpawar/spring-boot-order-service)
+> Order management microservice — **Spring Boot 3 · Java 21 · PostgreSQL**
 
-- ✅ Architecture: retrieval strategy, model routing, eval approach
-- ✅ Measurable outcome: latency / cost / accuracy figure
-- ✅ Stack: Python · vector store · LLM provider
+- **Idempotent writes** — `Idempotency-Key` enforced by a unique constraint, with race recovery in a separate `REQUIRES_NEW` transaction so a constraint violation can't poison the recovery read
+- **Domain-owned lifecycle** — legal status transitions live in the entity, so no service can move an order backwards
+- **One error contract** — RFC 7807 problem documents everywhere, trace ids on the unexpected ones
+- Flyway migrations · `ddl-auto: validate` · optimistic locking · `open-in-view: false` with `@EntityGraph`
+- JUnit 5 + Mockito units, plus an integration suite against a live PostgreSQL container
+- Multi-stage Docker · Compose · GitHub Actions CI
 
 ### 📱 [JetNoteApp](https://github.com/Ravinnpawar/JetNoteApp)
-> Production-grade Notes app — **Jetpack Compose + Clean Architecture**
-
-- ✅ Room · Coroutines · Navigation Compose · MVVM
-- ✅ Reference implementation of layered architecture and state management
+> Notes app in **Jetpack Compose + Clean Architecture** — Room, Coroutines, Navigation, MVVM
 
 ### 📚 [AndroidTraining](https://github.com/Ravinnpawar/AndroidTraining)
-> Structured Android curriculum — fundamentals through advanced architecture
-
-- ✅ Kotlin, Compose, Coroutines, Networking, Architecture
-- ✅ Used to onboard and level up engineering teams
+> Structured Android curriculum I wrote and taught to engineering batches
 
 ---
 
@@ -139,35 +112,26 @@ That is the skill AI projects are short on. Most AI pilots don't fail because th
 
 ## 🌱 Currently
 
-- 🏗️ Designing **agentic and RAG systems** — retrieval quality, tool orchestration, evaluation harnesses
-- ☁️ Deepening **AWS & GCP AI infrastructure** for production LLM workloads
-- 📱 Exploring **on-device / hybrid inference** — where privacy and latency force AI to the edge
-- 🌾 **AgriTech Android App** — real-time mandi rates for Indian farmers
-- 🎥 **FutureProof Engineer** — YouTube channel on AI disruption and engineering careers
+- ☕ Building out the backend portfolio — an **event-driven service with Kafka**, then a microservices setup with gateway and service discovery
+- ☁️ **AWS for Java workloads** — ECS, RDS, SQS, and the observability to run them
+- 📖 Distributed-systems fundamentals: consistency, retries, the outbox pattern
+- ✍️ **FutureProof Engineer** — writing and video on engineering careers; author of *FutureProof Android*
 
 ---
 
 ## 🤝 Open To
 
 ```
-✅ AI Solution Architect — remote contract or full-time
-✅ AI architecture & feasibility reviews (short engagements)
-✅ RAG / agentic system design and delivery
-✅ Mobile + AI platform architecture
-✅ Technical advisory and team enablement
+✅ Java / Spring Boot backend engineering — Pune
+✅ Microservices and distributed systems
+✅ Regulated or high-scale domains: banking, retail, platform
 ```
-
-**Engagement models:** discovery sprint · architecture + reference implementation · fractional architect (part-time retainer)
 
 ---
 
-## 📫 Let's Talk
+## 📫 Contact
 
-**Have a problem you're not sure AI should solve?** That's usually the most useful conversation.
-
-📧 [Email](mailto:ravinnpawar@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/ravindra-pawar-51522283/) · 🐦 [Twitter/X](https://twitter.com/ravinnpawar)
-
-*Response within 24 hours.*
+📧 [Email](mailto:ravinnpawar@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/ravindra-pawar-51522283/)
 
 ---
 
